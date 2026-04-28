@@ -1,0 +1,116 @@
+# 🚀 February Learning – Backend Roadmap (Python, FastAPI, MongoDB, PostgreSQL)
+
+---
+
+## 1. Programming Foundations – Python
+- Syntax, control flow
+- Functions, modules, packages
+- OOP concepts
+- Exception handling
+- Virtual environments
+
+✅ Outcome: Modular Python coding ability
+
+---
+
+## 2. API Development Fundamentals
+- REST principles
+- HTTP methods & status codes
+- CRUD APIs
+- Pagination, file upload
+
+✅ Outcome: Basic API development using FastAPI
+
+---
+
+## 3. FastAPI Framework
+- Routing & APIRouter
+- Dependency Injection
+- Pydantic schemas
+- Async vs sync
+- Swagger/OpenAPI
+
+✅ Outcome: Production-ready API structure
+
+---
+
+## 4. Database Integration
+
+### PostgreSQL
+- SQL, joins, transactions
+- ORM (SQLAlchemy)
+
+### MongoDB
+- CRUD operations
+- Aggregations
+- Schema design
+
+✅ Outcome: SQL + NoSQL integration
+
+---
+
+## 5. Application Architecture
+- Layered structure (Router → Service → DB)
+- Repository pattern
+- Config management
+
+---
+
+## 6. Middleware
+- Request lifecycle
+- Logging middleware
+- Auth hooks
+
+---
+
+## 7. Error Handling
+- Global exception handling
+- Custom errors
+- Validation formatting
+
+---
+
+## 8. Logging System
+- Rotating logs
+- Log levels
+- File logging
+
+---
+
+## 9. Security
+- JWT authentication
+- Password hashing
+- CORS
+- Input validation
+
+---
+
+## 10. Performance Basics
+- Async programming
+- Connection pooling
+- Query optimization
+
+---
+
+## 🏗 Capstone Project
+- FastAPI backend
+- PostgreSQL + MongoDB
+- Middleware + logging
+- Auth system
+
+
+cat > datavault-project.md << 'EOF'
+# DataVault API Project
+
+A FastAPI + MongoDB backend system with authentication, logging, and CRUD operations.
+
+## Features
+- JWT Authentication (Access + Refresh tokens)
+- CRUD operations with MongoDB
+- Global exception handling
+- Logging with file rotation
+
+## Architecture
+Router → Service → Repository → Database
+
+EOF
